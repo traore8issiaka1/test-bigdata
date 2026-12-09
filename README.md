@@ -1,16 +1,16 @@
-# Big Data Engineering — Travaux Pratiques
+# Big Data Engineering
 
-> Master 1 — DMI / FST / UCAD / ISI — Prof. Samba Ndiaye  
+> Encadreur : Prof. Samba Ndiaye — UCAD / ISI
 > Étudiant : Issiaka Traoré
 
 Ce dépôt contient les travaux réalisés dans le cadre du module Big Data Engineering, couvrant l'analyse des limites du traitement local, l'introduction à PySpark et le nettoyage de données à grande échelle.
 
-## Objectifs des TPs
+## Objectifs 
 
-### TP 1 — Analyse des limites du traitement local
+### Analyse des limites du traitement local
 L’objectif est de montrer que, au-delà d’un certain volume de données, un traitement local avec Pandas devient coûteux en mémoire, en temps et en stabilité. Analyse des fichiers `orders.csv` et `events.json`.
 
-### TP 2 — Premiers pas avec PySpark
+### Premiers pas avec PySpark
 Introduction à l'écosystème Spark :
 - Mise en place de l'environnement Spark local.
 - Implémentation d'un WordCount avec Spark SQL/DataFrames.
@@ -18,7 +18,7 @@ Introduction à l'écosystème Spark :
 - Analyse des performances et utilisation de la Spark UI (Jobs, Stages, Shuffles).
 - Comparaison des performances Spark vs Pandas.
 
-### TP 3 — Nettoyage et tests (Module de transformations)
+### Nettoyage et tests (Module de transformations)
 Industrialisation du traitement de données avec PySpark :
 - Création d'un module de transformations robuste (`src/transformations.py`).
 - Nettoyage des données clients (emails, téléphones, villes, dates de naissance).
@@ -26,21 +26,21 @@ Industrialisation du traitement de données avec PySpark :
 - Mise en place de tests unitaires avec `pytest` et `chispa`.
 - Gestion des doublons et normalisation.
 
-### TP (Optionnel/Avancé) — PySpark et MySQL : Fédération de bases de données
+### PySpark et MySQL : Fédération de bases de données
 Fédération de sources hétérogènes (`notebooks/TP_pyspark_mysql_OK.ipynb`) :
 - Configuration de la connexion JDBC vers MySQL.
 - Lecture et écriture de DataFrames PySpark dans des bases relationnelles.
 - Jointure de données issues de bases différentes (`ecommerce_crm` et `ecommerce_ventes`) et de fichiers plats (CSV).
 - Mise en place d'un audit d'intégrité référentielle inter-bases.
 
-### TP 4 — Spark SQL : Requêtage e-commerce
+### Spark SQL : Requêtage e-commerce
 Exploration approfondie des données avec Spark SQL :
 - Chargement de sources multiples (CSV, JSON) et création de vues temporaires.
 - Analyse de la pollution de données (cas du suffixe "FCFA").
 - Calcul d'indicateurs métier (CA par région, par canal, évolution mensuelle).
 - Optimisation et analyse de plans d'exécution avec `explain()`.
 
-### TP 5 — Jointures, Audit et Entonnoir de conversion
+### Jointures, Audit et Entonnoir de conversion
 Techniques avancées de manipulation de données :
 - Jointures multi-tables contrôlées (Comptage avant/après).
 - Audit référentiel pour identifier les données orphelines.
@@ -54,22 +54,22 @@ Techniques avancées de manipulation de données :
 ├── README.md
 ├── check_env.py            # Script de vérification de l'environnement
 ├── requirements.txt        # Dépendances Python
-├── init_tp3.sql            # Script d'initialisation SQL
+├── init.sql            # Script d'initialisation SQL
 ├── data/                   # Données (exclues du versionnement)
 │   └── generate_data.py    # Générateur de données synthétiques
 ├── docs/
-│   ├── DIAGNOSTIC.md        # Rapport TP1
-│   └── QUALITE.md           # Rapport TP3
+│   ├── DIAGNOSTIC.md        # Rapport 
+│   └── QUALITE.md           # Rapport 
 ├── notebooks/
-│   ├── TP1_exploration.ipynb
-│   ├── TP1_exploration(Colab).ipynb
-│   ├── TP2_wordcount.ipynb
-│   ├── TP3_Nettoyage.ipynb
-│   ├── TP4_spark_sql.ipynb
-│   ├── TP5_jointures.ipynb
-│   └── TP_pyspark_mysql_OK.ipynb
+│   ├── Exploration.ipynb
+│   ├── Exploration(Colab).ipynb
+│   ├── Wordcount.ipynb
+│   ├── Nettoyage.ipynb
+│   ├── Spark_sql.ipynb
+│   ├── Jointures.ipynb
+│   └── Pyspark_mysql_OK.ipynb
 ├── src/
-│   └── transformations.py   # Module de nettoyage (TP3)
+│   └── transformations.py   # Module de nettoyage 
 └── tests/
     ├── conftest.py
     └── test_transformations.py
@@ -117,11 +117,11 @@ pip install -r requirements.txt
 
 ## Livrables principaux
 
-- **TP1** : Notebooks d'exploration (Local et Colab) et rapport `DIAGNOSTIC.md`.
-- **TP2** : Notebook WordCount avec analyse Spark UI.
-- **TP3** : Module `transformations.py`, tests unitaires et rapport `QUALITE.md`.
-- **TP4** : Notebook `TP4_spark_sql.ipynb` avec analyses SQL et indicateurs.
-- **TP5** : Notebook `TP5_jointures.ipynb` avec audit et entonnoir de conversion.
+- **1** : Notebooks d'exploration (Local et Colab) et rapport `DIAGNOSTIC.md`.
+- **2** : Notebook WordCount avec analyse Spark UI.
+- **3** : Module `transformations.py`, tests unitaires et rapport `QUALITE.md`.
+- **4** : Notebook `Spark_sql.ipynb` avec analyses SQL et indicateurs.
+- **5** : Notebook `Jointures.ipynb` avec audit et entonnoir de conversion.
 
 ## Notes
 
